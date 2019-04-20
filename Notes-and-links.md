@@ -1,0 +1,1 @@
+https://github.com/PolymathNetwork/polymath-core/wiki/Prerequisite-Instructions-for-Deploying-and-Setting-Up-the-Polymath-Contracts
